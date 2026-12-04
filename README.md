@@ -1,5 +1,3 @@
-<img src="assets/banner.jpg" alt="" width="100%">
-
 <img align="right" width="300" src="assets/poster.jpg" alt="Sometimes you need to let it all out">
 
 ### Kayo
@@ -17,3 +15,5 @@ I make small tools for Windows, mostly in Rust and Python.
 Rust, Python, JavaScript, PHP, C++.
 
 <br clear="right">
+
+<p align="center"><img src="assets/banner.jpg" alt="" width="420"></p>

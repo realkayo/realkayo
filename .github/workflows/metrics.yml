@@ -32,5 +32,6 @@ jobs:
           # Black and white, to match the poster.
           extras_css: |
             #metrics-end, .items-wrapper, section, .field, .row, .column { filter: grayscale(1) contrast(1.15); }
-            h2, h2 a, .field a { color: #8a8a8a !important; }
-            h2 svg { fill: #8a8a8a !important; }
+            h1, h2, h3, h2 a, .field a { color: #8a8a8a !important; }
+            h2 svg, h3 svg { fill: #8a8a8a !important; }
+            .field.language svg { filter: contrast(.4) brightness(1.3); }

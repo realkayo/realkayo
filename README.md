@@ -7,8 +7,8 @@ I make small tools for Windows, mostly in Rust and Python.
 **Projects**
 
 - [izify](https://github.com/realkayo/izify): Spotify without ads, with themes. Installs with one PowerShell line.
-- [ColdBoot](https://github.com/realkayo/airu): Windows optimizer written in Rust. Cuts background bloat, clears shader cache, shows an FPS overlay.
-- [rencex](https://github.com/realkayo/rencex): Python obfuscator.
+- ColdBoot: Windows optimizer written in Rust. Cuts background bloat, clears shader cache, shows an FPS overlay.
+- rencex: Python obfuscator.
 
 **Stack**
 

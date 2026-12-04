@@ -15,5 +15,3 @@ I make small tools for Windows, mostly in Rust and Python.
 Rust, Python, JavaScript, PHP, C++.
 
 <br clear="right">
-
-<p align="center"><img src="assets/banner.jpg" alt="" width="420"></p>

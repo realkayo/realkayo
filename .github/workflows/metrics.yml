@@ -42,21 +42,10 @@ jobs:
           plugin_achievements_display: compact
           plugin_achievements_threshold: B
 
-          # Manga/anime from AniList. Make an account at anilist.co, put your
-          # username below and switch this to yes.
-          plugin_anilist: no
-          plugin_anilist_user: your-anilist-name
-          plugin_anilist_medias: anime, manga
-          plugin_anilist_sections: favorites, characters
-          plugin_anilist_limit: 2
-          plugin_anilist_limit_characters: 22
-
-          # Black-and-white zine look: everything in grayscale, heavy uppercase titles.
+          # Black and white, to match the poster.
           extras_css: |
             svg, body { background: transparent; }
             #metrics-end, .items-wrapper, section, .field, .row, .column { filter: grayscale(1) contrast(1.15); }
-            h2, h2.field { text-transform: uppercase; letter-spacing: .14em; font-weight: 900; }
-            h2 svg, .field svg { fill: currentColor; }
 
       # second image: recent activity, a random snippet of your code, starred topics
       - uses: lowlighter/metrics@latest
@@ -88,4 +77,3 @@ jobs:
 
           extras_css: |
             #metrics-end, .items-wrapper, section, .field, .row, .column { filter: grayscale(1) contrast(1.15); }
-            h2, h2.field { text-transform: uppercase; letter-spacing: .14em; font-weight: 900; }

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="140" viewBox="0 0 1280 140">
+<defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.6 1.05" result="a"/>
+    <feComposite in="SourceGraphic" in2="a" operator="in"/>
+  </filter></defs>
+<style>
+  .lat { font-family: 'Arial Black','Helvetica Neue',Helvetica,Arial,sans-serif; font-weight: 900; }
+  .jp  { font-family: 'Yu Gothic','Hiragino Kaku Gothic ProN','Noto Sans JP',Meiryo,sans-serif; font-weight: 900; }
+  .push { animation: push 1.6s ease-in-out infinite; }
+  @keyframes push { 0%,100% { transform: translateX(0); } 50% { transform: translateX(14px); } }
+</style>
+<rect width="1280" height="140" fill="#f1efe9"/>
+<text x="1236" y="96" text-anchor="end" class="jp" font-size="58" fill="#0b0b0b">つづく</text>
+<g class="push">
+  <polygon points="40,42 700,42 700,22 770,70 700,118 700,98 40,98" fill="#0b0b0b"/>
+  <text x="74" y="84" class="lat" font-size="36" fill="#f1efe9" letter-spacing="2">TO BE CONTINUED</text>
+</g>
+<rect width="1280" height="140" fill="#0b0b0b" filter="url(#grain)" opacity=".14"/>
+</svg>

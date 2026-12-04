@@ -15,3 +15,7 @@ I make small tools for Windows, mostly in Rust and Python.
 Rust, Python, JavaScript, PHP, C++.
 
 <br clear="right">
+
+<img src="metrics.svg" alt="GitHub stats" width="100%">
+
+<img src="metrics.plus.svg" alt="Recent activity" width="100%">

@@ -1,8 +1,10 @@
+<img src="assets/banner.jpg" alt="" width="100%">
+
 <img align="right" width="300" src="assets/poster.jpg" alt="Sometimes you need to let it all out">
 
 ### Kayo
 
-I make small tools for Windows, mostly in Rust, PowerShell and Python.
+I make small tools for Windows, mostly in Rust and Python.
 
 **Projects**
 
@@ -12,10 +14,6 @@ I make small tools for Windows, mostly in Rust, PowerShell and Python.
 
 **Stack**
 
-Rust, PowerShell, Python, JavaScript, PHP, C++.
+Rust, Python, JavaScript, PHP, C++.
 
 <br clear="right">
-
-<img src="metrics.svg" alt="GitHub stats" width="100%">
-
-<img src="metrics.plus.svg" alt="Recent activity" width="100%">

@@ -34,11 +34,11 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 11" width="210" height="16">
                                 <g>
                                     <rect class="day" x="0" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
-                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="15" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="30" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="45" y="0" width="11" height="11" fill="#40c463" rx="2" ry="2"/>
+                                    <rect class="day" x="60" y="0" width="11" height="11" fill="#216e39" rx="2" ry="2"/>
+                                    <rect class="day" x="75" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="90" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="105" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="120" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
@@ -46,7 +46,7 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                                     <rect class="day" x="150" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="165" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
                                     <rect class="day" x="180" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
-                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#ebedf0" rx="2" ry="2"/>
+                                    <rect class="day" x="195" y="0" width="11" height="11" fill="#9be9a8" rx="2" ry="2"/>
                                 </g>
                             </svg>
                         </div>
@@ -74,14 +74,14 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="346.3805996308874" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="346.3805996308874" y="0" width="34.126488984318435" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="380.5070886152059" y="0" width="26.915125387370523" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="407.4222140025764" y="0" width="17.122779573036244" height="8" fill="#000080"/>
-                    <rect mask="url(#languages-bar)" x="424.54499357561264" y="0" width="9.56811574632855" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="434.1131093219412" y="0" width="9.288149844445229" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="443.4012591663864" y="0" width="9.1294889554921" height="8" fill="#4F5D95"/>
-                    <rect mask="url(#languages-bar)" x="452.5307481218785" y="0" width="7.469251878121523" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="346.0228497096194" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="346.0228497096194" y="0" width="34.09124235456983" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="380.1140920641892" y="0" width="26.88732682128885" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="407.00141888547813" y="0" width="17.105094768948863" height="8" fill="#000080"/>
+                    <rect mask="url(#languages-bar)" x="424.106513654427" y="0" width="9.642123067769356" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="433.7486367221963" y="0" width="9.558233574351886" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="443.30687029654814" y="0" width="9.12005980744361" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="452.42693010399177" y="0" width="7.573069896008207" height="8" fill="#663399"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -94,7 +94,7 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                             </div>
                             <small>
                                 <div>25.5 MB</div>
-                                <div>75.3%</div>
+                                <div>75.22%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -112,13 +112,13 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                TypeScript
+                                JavaScript
                             </div>
                             <small>
-                                <div>706 kB</div>
-                                <div>2.08%</div>
+                                <div>712 kB</div>
+                                <div>2.1%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -144,7 +144,7 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                             </div>
                             <small>
                                 <div>2.52 MB</div>
-                                <div>7.42%</div>
+                                <div>7.41%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -162,13 +162,13 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                JavaScript
+                                TypeScript
                             </div>
                             <small>
-                                <div>685 kB</div>
-                                <div>2.02%</div>
+                                <div>706 kB</div>
+                                <div>2.08%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -179,8 +179,8 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                                 CSS
                             </div>
                             <small>
-                                <div>551 kB</div>
-                                <div>1.62%</div>
+                                <div>559 kB</div>
+                                <div>1.65%</div>
                             </small>
                         </div>
                     </section>
@@ -2126,10 +2126,10 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                                 <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.375 0,1.375 z"/>
                                 <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.375 1.7,2.375 z"/>
                             </g>
-                            <g transform="translate(-10.2, 11.9375)">
+                            <g transform="translate(-10.2, 11.875)">
                                 <path fill="#9be9a8" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.0625 0,1.0625 z"/>
-                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.0625 1.7,2.0625 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2.125 0,1.125 z"/>
+                                <path fill="#9be9a8" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1.125 1.7,2.125 z"/>
                             </g>
                         </g>
                         <g transform="translate(86.7, 51)">
@@ -2196,6 +2196,11 @@ h2 svg, h3 svg { fill: #8a8a8a !important; }
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
                             </g>
                             <g transform="translate(-8.5, 11)">
+                                <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
+                                <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
+                            </g>
+                            <g transform="translate(-10.2, 12)">
                                 <path fill="#ebedf0" d="M1.7,2 0,1 1.7,0 3.4,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness1)" d="M0,1 1.7,2 1.7,2 0,1 z"/>
                                 <path fill="#ebedf0" filter="url(#brightness2)" d="M1.7,2 3.4,1 3.4,1 1.7,2 z"/>
